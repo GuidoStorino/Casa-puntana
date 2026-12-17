@@ -17,7 +17,7 @@ export const casa = {
 
   // PENDIENTE: poné tu número con código de país, sin + ni espacios (Argentina celular: 549 + código de área + número).
   // Mientras sea null, los botones de contacto llevan a Airbnb.
-  whatsapp: 54901144052302,
+  whatsapp: 1144052302,
 
   // Ubicación aproximada que muestra el mapa (centro de San Luis).
   // Reemplazá por las coordenadas de la casa: en Google Maps, clic derecho sobre el punto y copiá los números.
